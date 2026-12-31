@@ -10,18 +10,38 @@ Workers AI 的 `@cf/openai/whisper-large-v3-turbo` 是 46.63 Neurons/音訊分�
 
 [s1-general.mp3](https://github.com/user-attachments/files/37039366/s1-general.mp3)
 
+
+
+https://github.com/user-attachments/assets/536ad491-d2b0-466a-8971-7190f370a12a
+
+
 **s2 數字**
 
 [s2-numbers.mp3](https://github.com/user-attachments/files/37039398/s2-numbers.mp3)
+
+
+
+https://github.com/user-attachments/assets/7ca84cf3-85db-441f-b869-f848be978b2b
+
 
 
 **s3 技術中英混雜**
 
 [s3-tech.mp3](https://github.com/user-attachments/files/37039430/s3-tech.mp3)
 
+
+
+https://github.com/user-attachments/assets/00a1d58c-66a1-4c99-923e-944fbe862f66
+
+
 **s4 台灣地名**
 
 [s4-places.mp3](https://github.com/user-attachments/files/37039446/s4-places.mp3)
+
+
+
+https://github.com/user-attachments/assets/b3a7b1e2-b5eb-45d0-8dec-b71df23545ed
+
 
 
 ## 結果
