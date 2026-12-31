@@ -6,6 +6,24 @@ Workers AI 的 `@cf/openai/whisper-large-v3-turbo` 是 46.63 Neurons/音訊分�
 
 測試音檔可以直接點開聽（MP3 版，與 `samples/` 內的 WAV 同內容）：[s1 一般句](samples/s1-general.mp3)、[s2 數字](samples/s2-numbers.mp3)、[s3 技術中英混雜](samples/s3-tech.mp3)、[s4 台灣地名](samples/s4-places.mp3)。
 
+**s1 一般句**
+
+[s1-general.mp3](https://github.com/user-attachments/files/37039366/s1-general.mp3)
+
+**s2 數字**
+
+[s2-numbers.mp3](https://github.com/user-attachments/files/37039398/s2-numbers.mp3)
+
+
+**s3 技術中英混雜**
+
+[s3-tech.mp3](https://github.com/user-attachments/files/37039430/s3-tech.mp3)
+
+**s4 台灣地名**
+
+[s4-places.mp3](https://github.com/user-attachments/files/37039446/s4-places.mp3)
+
+
 ## 結果
 
 四段乾淨音檔（一般句、數字、技術中英混雜、台灣地名）的原始 CER 分別是 0.385、0.348、0.135、0.062，但前兩段的高 CER 幾乎全是字體問題，不是聽錯：`language=zh` 的 s1 輸出整段簡體（"今天早上9点半,我们在台北车站集合,记得带身份证和充电线。"），s2 也混了簡體。加一層簡轉繁對照後 CER 降到 0.077 與 0.196；s3、s4 本來就輸出繁體。也就是說，台灣場景用這個 API，後處理的簡繁轉換不是可選項，是必備管線，正式環境應接 OpenCC 這類完整對照表，程式裡的子集只是示範量測方法。`initial_prompt` 寫明繁體中文與專有名詞後，s3 的 CER 完全沒變（0.135），只改善了標點；不指定 language 的自動偵測與指定 zh 在 s4 得到一模一樣的結果。
